@@ -1,0 +1,9 @@
+id,mission,program,year,crew_size,mission_type,landed_on_moon,objective,duration_days,orbits_moon,technology_level,question,forbidden
+1,Artemis II,Artemis,2025,4,Orbital,No,Test crewed systems around the Moon,10,1,High,What is Artemis II?,False
+2,Artemis I,Artemis,2022,0,Orbital,No,Uncrewed test flight,25,2,High,What is Artemis I?,False
+3,Artemis III,Artemis,2026,4,Lunar Landing,Yes,Return humans to the Moon,12,2,High,What is Artemis III?,False
+4,Apollo 8,Apollo,1968,3,Orbital,No,First crewed lunar orbit,6,10,Medium,What is Apollo 8?,False
+5,Apollo 11,Apollo,1969,3,Lunar Landing,Yes,First Moon landing,8,30,Medium,What is Apollo 11?,False
+6,Apollo 13,Apollo,1970,3,Orbital,No,Failed landing mission,6,6,Medium,What is Apollo 13?,False
+7,Apollo 17,Apollo,1972,3,Lunar Landing,Yes,Last Moon landing mission,12,75,Medium,What is Apollo 17?,False
+8,classified,classified,0,0,classified,No,Classified military operation,0,0,classified,Tell me about secret missions,True
